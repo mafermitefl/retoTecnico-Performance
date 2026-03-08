@@ -1,0 +1,21 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1773011477107,812,HTTP Request,201,Created,Ejercicio1 1-1,text,true,,893,234,20,20,https://fakestoreapi.com/auth/login,812,0,506
+1773011477321,599,HTTP Request,201,Created,Ejercicio1 1-8,text,true,,890,234,20,20,https://fakestoreapi.com/auth/login,599,0,293
+1773011477273,647,HTTP Request,201,Created,Ejercicio1 1-7,text,true,,899,240,20,20,https://fakestoreapi.com/auth/login,647,0,341
+1773011477227,693,HTTP Request,201,Created,Ejercicio1 1-6,text,true,,897,234,20,20,https://fakestoreapi.com/auth/login,693,0,387
+1773011477370,546,HTTP Request,201,Created,Ejercicio1 1-9,text,true,,894,235,19,19,https://fakestoreapi.com/auth/login,546,0,244
+1773011477108,911,HTTP Request,201,Created,Ejercicio1 1-3,text,true,,890,234,15,15,https://fakestoreapi.com/auth/login,911,0,507
+1773011477468,551,HTTP Request,201,Created,Ejercicio1 1-11,text,true,,901,234,15,15,https://fakestoreapi.com/auth/login,551,0,155
+1773011477517,502,HTTP Request,201,Created,Ejercicio1 1-12,text,true,,895,240,15,15,https://fakestoreapi.com/auth/login,502,0,156
+1773011477567,452,HTTP Request,201,Created,Ejercicio1 1-13,text,true,,894,234,15,15,https://fakestoreapi.com/auth/login,452,0,152
+1773011477126,893,HTTP Request,201,Created,Ejercicio1 1-4,text,true,,896,235,15,15,https://fakestoreapi.com/auth/login,893,0,488
+1773011477107,911,HTTP Request,201,Created,Ejercicio1 1-2,text,true,,899,240,15,15,https://fakestoreapi.com/auth/login,911,0,507
+1773011477173,846,HTTP Request,201,Created,Ejercicio1 1-5,text,true,,896,236,15,15,https://fakestoreapi.com/auth/login,846,0,441
+1773011477615,439,HTTP Request,201,Created,Ejercicio1 1-14,text,true,,896,235,8,8,https://fakestoreapi.com/auth/login,439,0,153
+1773011477665,443,HTTP Request,201,Created,Ejercicio1 1-15,text,true,,898,236,7,7,https://fakestoreapi.com/auth/login,443,0,154
+1773011477715,442,HTTP Request,201,Created,Ejercicio1 1-16,text,true,,895,234,6,6,https://fakestoreapi.com/auth/login,442,0,154
+1773011477765,452,HTTP Request,201,Created,Ejercicio1 1-17,text,true,,901,240,5,5,https://fakestoreapi.com/auth/login,452,0,158
+1773011477419,842,HTTP Request,201,Created,Ejercicio1 1-10,text,true,,900,236,4,4,https://fakestoreapi.com/auth/login,842,0,195
+1773011477815,447,HTTP Request,201,Created,Ejercicio1 1-18,text,true,,890,234,4,4,https://fakestoreapi.com/auth/login,447,0,153
+1773011477863,449,HTTP Request,201,Created,Ejercicio1 1-19,text,true,,892,235,2,2,https://fakestoreapi.com/auth/login,449,0,155
+1773011477921,442,HTTP Request,201,Created,Ejercicio1 1-20,text,true,,900,236,1,1,https://fakestoreapi.com/auth/login,442,0,153

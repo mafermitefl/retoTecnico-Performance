@@ -1,0 +1,14 @@
+##Carga 20PTS
+.\jmeter.bat -n `
+-t "C:\Users\llNana\Documents\Personal\Pruebas\tcs\retoTecnico-Performance\Ejercicio1.jmx" `
+-l "C:\Users\llNana\Documents\Personal\Pruebas\tcs\retoTecnico-Performance\20260308\20PTS\ArchivoCSV\resultados.jtl" `
+-e `
+-o "C:\Users\llNana\Documents\Personal\Pruebas\tcs\retoTecnico-Performance\20260308\20PTS\Reporte"
+
+
+##Carga 100PTS
+.\jmeter.bat -n `
+-t "C:\Users\llNana\Documents\Personal\Pruebas\tcs\retoTecnico-Performance\Ejercicio1.jmx" `
+-l "C:\Users\llNana\Documents\Personal\Pruebas\tcs\retoTecnico-Performance\20260308\100PTS\ArchivoCSV\resultados.jtl" `
+-e `
+-o "C:\Users\llNana\Documents\Personal\Pruebas\tcs\retoTecnico-Performance\20260308\100PTS\Reporte"

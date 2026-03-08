@@ -1,0 +1,108 @@
+=================================
+CONCLUSIONES – PRUEBA DE CARGA 
+=================================
+
+1. Resumen de la ejecución
+La prueba de carga se ejecutó sobre el endpoint de /auth/login del servicio, bajo un escenario de concurrencia inicial de 20 usuarios simultáneos, generando un total de 20 solicitudes durante la ejecución del test.
+
+-------------------------------------------
+
+2. Tiempos de respuesta
+Los tiempos de respuesta obtenidos fueron los siguientes:
+- Tiempo promedio: 860 ms
+- Tiempo mínimo: 688 ms
+- Tiempo máximo: 1168 ms
+- Desviación estándar: 179.60 ms
+
+Estos valores indican que el servicio respondió de manera consistente bajo concurrencia inicial, manteniéndose dentro del umbral máximo permitido de 1500 ms.
+
+-------------------------------------------
+
+3. Throughput
+El throughput alcanzado durante la ejecución fue de:
+- 13.1 solicitudes por segundo
+
+Este valor es coherente con la configuración del escenario, considerando que cada usuario ejecutó una única solicitud y no se configuró una carga sostenida.
+
+-------------------------------------------
+
+4. Tasa de errores
+- Tasa de error: 0.00 %
+
+No se registraron errores durante la ejecución de la prueba. Todas las solicitudes cumplieron con las validaciones funcionales y de tiempo configuradas.
+
+-------------------------------------------
+
+5. Validaciones
+- La Duration Assertion validó correctamente que el 100 % de las solicitudes respondieran en menos de 1500 ms.
+- La JSON Assertion confirmó la existencia y correcto contenido del campo token en todas las respuestas obtenidas, sin que este sea nulo.
+- Los códigos de respuesta HTTP fueron exitosos en la totalidad de las solicitudes.
+
+-------------------------------------------
+
+6. Conclusión final
+El endpoint de login presenta un comportamiento estable ante un escenario de concurrencia inicial de 20 usuarios, respondiendo de forma consistente, sin errores y dentro de los tiempos de respuesta esperados.
+
+-------------------------------------------
+
+7. Recomendaciones
+Para un análisis más completo del rendimiento del sistema, se recomienda:
+- Ejecutar pruebas con mayor número de iteraciones por usuario.
+- Implementar carga sostenida durante un mayor período de tiempo.
+- Evaluar el comportamiento del servicio bajo mayores niveles de concurrencia y control explícito del throughput.
+
+======================================================
+RESULTADOS ADICIONALES – PRUEBA DE 100 SOLICITUDES
+======================================================
+1. Resumen de la ejecución
+Se ejecutó una prueba de carga adicional incrementando el volumen a un total de 100 solicitudes sobre el endpoint /auth/login, con el objetivo de evaluar el comportamiento del servicio ante un mayor nivel de concurrencia.
+
+-------------------------------------------
+
+2. Tiempos de respuesta
+Los tiempos de respuesta obtenidos durante esta ejecución fueron los siguientes:
+- Tiempo promedio: 1314.81 ms
+- Tiempo mínimo: 778 ms
+- Tiempo máximo: 1714 ms
+
+Adicionalmente, el análisis por percentiles mostró los siguientes valores:
+- Percentil 90: 1619.20 ms
+- Percentil 95: 1672.00 ms
+- Percentil 99: 1713.86 ms
+
+Estos resultados evidencian que una parte significativa de las solicitudes superó el umbral máximo permitido de 1500 ms, especialmente a partir del percentil 90.
+
+-------------------------------------------
+
+3. Throughput
+El throughput alcanzado durante la ejecución fue de:
+- 58.28 solicitudes por segundo
+
+Este incremento en el número de transacciones procesadas refleja una mayor carga sobre el servicio, aunque con un impacto negativo en los tiempos de respuesta y la estabilidad general.
+
+-------------------------------------------
+
+4. Tasa de errores
+- Tasa de error: 31.00 %
+
+Se registró una tasa de error considerable, indicando que el servicio comenzó a presentar fallas bajo este nivel de carga. Estos errores se asocian principalmente a solicitudes que no cumplieron con los tiempos máximos definidos en la prueba.
+
+-------------------------------------------
+
+5. Validaciones
+- La Duration Assertion identificó correctamente las solicitudes cuyo tiempo de respuesta superó los 1500 ms.
+- La JSON Assertion permitió validar la estructura de la respuesta en las solicitudes exitosas.
+- Los códigos de respuesta HTTP fueron exitosos únicamente en las solicitudes que cumplieron con los criterios establecidos.
+
+-------------------------------------------
+
+6. Conclusión final
+Bajo un escenario de 100 solicitudes, el endpoint de login no logra mantener un comportamiento estable ni cumplir con los tiempos de respuesta definidos. El aumento en la carga impactó directamente tanto en la latencia como en la tasa de errores, evidenciando limitaciones en la capacidad del servicio para escalar.
+
+-------------------------------------------
+
+7. Recomendaciones
+A partir de los resultados obtenidos, se recomienda:
+- Realizar pruebas de carga incremental para identificar el umbral máximo aceptable del servicio.
+- Analizar posibles cuellos de botella a nivel de backend.
+- Implementar mecanismos de control de carga y optimización antes de exponer el servicio a mayores volúmenes de tráfico.
